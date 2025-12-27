@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Zona Barber's</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome para íconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <img src="imag/images.png" alt="Logo Barbería" class="logo">
+    <h1 class="site-title">Zona Barber's</h1>
+    <!-- <p class="site-subtitle">Estilo y precisión</p> -->
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Tu estilo, nuestra pasión</h2>
+    <p>Cortes modernos, atención personalizada y ambiente elegante.</p>
+    <a href="#" id="btnReservaHero" class="btn">Reservar por WhatsApp</a>
+  </section>
+
+  <!-- Galería -->
+  <section class="galeria">
+    <h2>Cortes de muestra</h2>
+    <div class="grid" id="galeriaGrid">
+      <!-- Fotos generadas por JS -->
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section class="horarios">
+    <h2>Horarios</h2>
+    <ul>
+      <li>Lunes: Cerrado</li>
+      <li>Martes a Viernes: 10:00 – 20:00</li>
+      <li>Sábado: 10:00 – 18:00</li>
+      <li>Domingo: Cerrado</li>
+    </ul>
+    <a href="#" id="btnReservaHorarios" class="btn">Reservar ahora</a>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <div class="social">
+      <a href="#" id="btnReservaContacto" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://instagram.com/tu_barberia" class="instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://facebook.com/tu_barberia" class="facebook"><i class="fab fa-facebook-f"></i></a>
+    </div>
+  </section>
+
+  <!-- Ubicación -->
+  <section class="ubicacion">
+    <h2>Ubicación</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13088.362957228335!2d-56.203892866846445!3d-34.90417231375197!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f802d934f2cbd%3A0x23b5034c707bf9fe!2sCentro%2C%20Montevideo%2C%20Montevideo%20Department!5e0!3m2!1sen!2suy!4v1766850021713!5m2!1sen!2suy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Zona Barber's. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
