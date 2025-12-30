@@ -2,8 +2,8 @@
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Configuración WhatsApp
-const WHATSAPP_NUMBER = '59895534446'; // tu número sin "+"
-const WHATSAPP_MESSAGE = 'Hola, quiero reservar un turno en la barbería.';
+const WHATSAPP_NUMBER = '59893574391'; // tu número sin "+"
+const WHATSAPP_MESSAGE = 'Hola, quiero mi sitio Web.';
 
 function buildWhatsAppLink(number, message){
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
