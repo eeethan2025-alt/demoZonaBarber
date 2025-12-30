@@ -79,6 +79,7 @@ body {
   text-align: center;
   padding: 30px 20px;
 }
+
 .social a {
   margin: 0 10px;
   font-size: 24px;
@@ -89,6 +90,7 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 50%;
+  text-decoration: none;
 }
 .whatsapp { background: #000000; }
 .instagram { background: #212020; }
